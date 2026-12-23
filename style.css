@@ -1,0 +1,17 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+h1{
+    color: aqua;
+}
+
+button{
+    padding: 10px 20px;
+    background-color: azure;
+    color: aliceblue;
+    border: none;
+    cursor: pointer;
+}
+
+
