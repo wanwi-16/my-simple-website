@@ -1,0 +1,23 @@
+name: Deploy to Github Pages
+
+on:
+  phush:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubunyu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+  steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Deploy to github Pages
+      uses: peaceiris/actions-gh-page@v4
+      with:
+        github_token: ${{ secrets.GITHUB_TOKEN}}
+        publish_dir: ./
